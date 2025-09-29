@@ -79,7 +79,7 @@ const createBruxo = (req, res) => {
     const { nome, casa, anoNascimento, especialidade, nivelMagia, ativo } = req.body;
 
     if (!nome || !casa || !anoNascimento || !especialidade || !nivelMagia) {
-        return res.satatus(400).json({
+        return res.status(400).json({
         sucess: false,
         message: "Feitiço mal executado! Verifique os ingredientes.",
         error: "VALIDATION_ERROR",
